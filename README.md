@@ -11,6 +11,3 @@ The notebook focuses on:
 - Target variable imbalance study
 - Correlation heatmaps
 - Relationship analysis between features and loan default behavior
-
-
-
